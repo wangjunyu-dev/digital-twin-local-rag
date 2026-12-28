@@ -1,0 +1,15 @@
+# 真实语料与索引（绝不提交）
+data/raw/*.jsonl
+src/corpus.jsonl
+src/emb.pkl
+src/persona_card.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
